@@ -106,7 +106,10 @@
 </p> -->
 <br>
 <br>
-<h2 align="center">🧩 Problem Solving</h2>
+<h2 align="center">📝 Blog & 🧩 Problem Solving</h2>
+<p align="center">
+  <a href="https://velog.io/@ssy02/posts"><img src="https://velo-card.profilecard.workers.dev/api?name=ssy02&amp;theme=github_dark&amp;count=3" alt="손세영의 velog 프로필과 최근 게시글"></a>
+</p>
 <p align="center">
   <a href="https://github.com/SonSeYoung02/problem-solving"><img src="https://img.shields.io/badge/Algorithm-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="알고리즘 풀이 저장소"></a>
 </p>
