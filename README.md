@@ -1,6 +1,6 @@
 <!-- 배너 문구와 색상은 assets/profile-banner.svg에서 수정할 수 있습니다. -->
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Son Se Young — Backend Developer">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Son SeYoung — Backend Developer">
 </p>
 
 <br>
@@ -17,33 +17,23 @@
 
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,c,python,js&perline=10" alt="Tech Stack" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=java,c,python,js&perline=10" alt="Language: Java, C, Python, JavaScript">
 </p>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=spring,nodejs,mysql,redis&perline=10" alt="Backend" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,mysql,redis&perline=10" alt="Backend: Spring, Node.js, MySQL, Redis">
 </p>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=azure,aws,docker,nginx&perline=10" alt="Infra">
-  </a>
+  <img src="https://skillicons.dev/icons?i=azure,aws,docker,nginx&perline=10" alt="Infra: Azure, AWS, Docker, Nginx">
 </p>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,githubactions,github&perline=10" alt="Version Control" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=git,githubactions,github&perline=10" alt="Git &amp; CI: Git, GitHub Actions, GitHub">
 </p>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=arduino,raspberrypi&perline=10" alt="Hardware" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi&perline=10" alt="Hardware: Arduino, Raspberry Pi">
 </p>
 
 <br>
@@ -90,16 +80,16 @@
 <h2 align="center">🏆 Activities & 🎖️ Certifications</h2>
 
 <p align="center">
-  🏆 <strong>2025학년도 1학기 교내 모바일프로그래밍 경진대회 3등</strong>
+  🏆 <strong>교내 모바일프로그래밍 경진대회 3등</strong> (2025학년도 1학기)
 </p>
 <p align="center">
-  🏅 <strong>COS Pro 2급 (Python)</strong> · YBM
+  🎖️ <strong>COS Pro 2급 (Python)</strong> · YBM (2026.12)
 </p>
 <!-- <p align="center">
   🏆 <strong>수상이력 입력</strong> (YYYY.MM)
 </p> -->
 <!-- <p align="center">
-  🏅 <strong>자격증명 입력</strong> (YYYY.MM)
+  🎖️ <strong>자격증명 입력</strong> (YYYY.MM)
 </p> -->
 
 <br>
@@ -124,10 +114,10 @@
 <h2 align="center">🔥 GitHub Stats</h2>
 <p align="center">
   <img src="https://github-readme-stats-iota-tawny-98.vercel.app/api/top-langs/?username=SonSeYoung02&hide_border=false&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d&layout=donut&langs_count=5&exclude_repo=github-readme-stats" height="195" alt="주로 사용하는 언어 비율 도넛 차트">
-  <img src="https://github-readme-stats-iota-tawny-98.vercel.app/api?username=SonSeYoung02&hide_border=false&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d&show_icons=true&ring_color=58a6ff&custom_title=Son%20Se%20Young%27s%20GitHub%20Stats" height="195" alt="손세영의 GitHub 활동 통계">
+  <img src="https://github-readme-stats-iota-tawny-98.vercel.app/api?username=SonSeYoung02&hide_border=false&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d&show_icons=true&ring_color=58a6ff&custom_title=Son%20SeYoung%27s%20GitHub%20Stats" height="195" alt="손세영의 GitHub 활동 통계">
 </p>
 
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=SonSeYoung02&amp;theme=github-dark-blue&amp;hide_border=false" alt="손세영의 GitHub 연속 기여 기록">
+  <img src="https://streak-stats.demolab.com/?user=SonSeYoung02&amp;theme=github-dark-blue&amp;hide_border=false&amp;border=30363d" alt="손세영의 GitHub 연속 기여 기록">
 </p>
