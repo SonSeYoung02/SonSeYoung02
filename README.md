@@ -9,6 +9,9 @@
   <strong>손세영 · Son SeYoung</strong><br>
   <strong>Sungkyul University, Department of Computer Engineering ('21)</strong><br>
   백엔드 개발자를 목표로 하고 있습니다!
+  <br>
+  <br>
+  <a href="mailto:ssy020213@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </div>
 
 <br>
