@@ -11,6 +11,7 @@
   백엔드 개발자를 목표로 하고 있습니다!
   <br>
   <br>
+  <a href="https://velog.io/@ssy02/posts"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white" alt="Velog 블로그"></a>
   <a href="mailto:ssy020213@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </div>
 
@@ -94,13 +95,6 @@
 <!-- <p align="center">
   🎖️ <strong>자격증명 입력</strong> (YYYY.MM)
 </p> -->
-
-<br>
-
-<h2 align="center">✍️ Tech Blog</h2>
-<p align="center">
-  <a href="https://velog.io/@ssy02/posts"><img src="https://velo-card.profilecard.workers.dev/api?name=ssy02&amp;theme=github_dark&amp;count=3" alt="손세영의 velog 프로필과 최근 게시글"></a>
-</p>
 
 <br>
 
